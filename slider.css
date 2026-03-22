@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slider {
+  width: 100%; /* 5 card tampil */
+  overflow: hidden;
+  border: 1px solid red;
+}
+
+.track {
+  display: flex;
+
+  /* 🔥 ANIMASI SMOOTH */
+  animation: slide 10s linear infinite;
+}
+
+.card {
+  width: 20%;
+  height: 120px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: lightblue;
+  border: 1px solid black;
+}
+
+/* 🔥 KEYFRAME */
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-1000px); /* 5 card */
+  }
+}
